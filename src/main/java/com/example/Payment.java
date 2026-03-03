@@ -8,7 +8,6 @@ public class Payment {
     private String paymentMethod;
     private String status;
 
-    // Constructor
     public Payment(double amount, String paymentMethod) {
         this.paymentId = UUID.randomUUID().toString();
         this.amount = amount;
@@ -16,7 +15,6 @@ public class Payment {
         this.status = "PENDING";
     }
 
-    // Process payment
     public boolean processPayment() {
         if (amount <= 0) {
             this.status = "FAILED";
@@ -26,7 +24,6 @@ public class Payment {
         return true;
     }
 
-    // Get payment details
     public String getPaymentDetails() {
         return "Payment Details:\n" +
                "Payment ID: " + paymentId + "\n" +
@@ -35,7 +32,6 @@ public class Payment {
                "Status: " + status;
     }
 
-    // Getters and Setters
     public String getPaymentId() {
         return paymentId;
     }

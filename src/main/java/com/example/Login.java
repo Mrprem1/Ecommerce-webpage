@@ -5,19 +5,16 @@ public class Login {
     private String password;
     private boolean isLoggedIn;
 
-    // Constructor
     public Login(String username, String password) {
         this.username = username;
         this.password = password;
         this.isLoggedIn = false;
     }
 
-    // Validate credentials
     public boolean validateCredentials(String username, String password) {
         return this.username.equals(username) && this.password.equals(password);
     }
 
-    // Login method
     public boolean login(String username, String password) {
         if (validateCredentials(username, password)) {
             this.isLoggedIn = true;
@@ -29,7 +26,6 @@ public class Login {
         }
     }
 
-    // Logout method
     public void logout() {
         if (isLoggedIn) {
             System.out.println("Logging out user: " + username);
@@ -39,12 +35,10 @@ public class Login {
         }
     }
 
-    // Check if user is logged in
     public boolean isLoggedIn() {
         return isLoggedIn;
     }
 
-    // Getters and Setters
     public String getUsername() {
         return username;
     }
